@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/ranghetti/sen2r/master/utils/vector/s2_tiles.rds
